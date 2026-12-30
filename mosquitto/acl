@@ -1,0 +1,22 @@
+user serveur
+topic read air/#
+topic write air/+/alerte
+topic write air/+/ventilation
+
+user observateur
+topic read air/#
+
+user salle1
+topic write air/salle1/mesures
+topic write air/salle1/etat
+topic read air/salle1/ventilation
+
+user salle2
+topic write air/salle2/mesures
+topic write air/salle2/etat
+topic read air/salle2/ventilation
+
+user salle3
+topic write air/salle3/mesures
+topic write air/salle3/etat
+topic read air/salle3/ventilation

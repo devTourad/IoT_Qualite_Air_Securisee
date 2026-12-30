@@ -1,0 +1,9 @@
+{
+    "co2":  {"attention": 1000, "alerte": 1500, "min": 300, "max": 10000},
+    "pm25": {"attention": 15,   "alerte": 35,   "min": 0,   "max": 1000},
+    "pm10": {"attention": 45,   "alerte": 100,  "min": 0,   "max": 1000},
+    "co":   {"attention": 9,    "alerte": 35,   "min": 0,   "max": 1000},
+    "no2":  {"attention": 25,   "alerte": 200,  "min": 0,   "max": 2000},
+    "temp": {"min": -10, "max": 50},
+    "hum":  {"attention": 60, "alerte": 70, "attention_bas": 30, "alerte_bas": 20, "min": 0, "max": 100}
+}

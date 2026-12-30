@@ -1,0 +1,5 @@
+mots_de_passe.json
+certs/
+*.key
+*.deb
+__pycache__/
